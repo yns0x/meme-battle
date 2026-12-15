@@ -1,4 +1,14 @@
-# Make it Meme — Modded
+# Meme Battle : jeu de mèmes multijoueur en temps réel
+
+> Jeu de soirée dans le navigateur : chaque manche, les joueurs légendent une image, votent pour
+> le meilleur mème (jamais le leur) et grimpent au classement. Serveur Node.js + Socket.IO.
+
+Projet personnel · Septembre 2026
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
+![Canvas](https://img.shields.io/badge/Canvas_API-E34F26?style=flat&logo=html5&logoColor=white)
 
 Clone multijoueur en temps réel inspiré du principe de Make it Meme (image imposée
 → légende → vote collectif → classement), avec un mode supplémentaire **Upload
